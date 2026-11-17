@@ -1,4 +1,4 @@
-# C
+# C -
 # C Programming Repository
 
 A structured collection of **C programming implementations, exercises, and core foundations**, designed for quick reference, learning, and system-level experimentation. 
