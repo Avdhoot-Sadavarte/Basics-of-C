@@ -34,6 +34,6 @@
     printf("Enter redius:");
     scanf("%f",&redius);
     printf("Area of circle is : %f \n",3.14*redius*redius);
-    
+    printf("perimeter of circle is : %f \n",2*3.14*redius);
     return 0;
 }
