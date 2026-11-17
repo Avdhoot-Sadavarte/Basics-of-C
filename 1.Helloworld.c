@@ -33,7 +33,7 @@
     float redius;
     printf("Enter redius:");
     scanf("%f",&redius);
-    printf("Area of circle is : %f \n",3.14*redius*redius);  
+    printf("Area of circle is : %f \n",3.14*redius*redius);
     
     return 0;
 }
